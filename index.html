@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RPS Arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background animation -->
+<video class="bg-video" autoplay muted loop playsinline>
+  <source src="./assets/bg.mp4" type="video/mp4">
+</video>
+<div class="bg-overlay"></div>
+
+<!-- GAME UI -->
+<div class="arena">
+
+  <header class="arena-header">
+    <h1>Rock Paper Scissors</h1>
+    <span>CYBER MODE</span>
+  </header>
+
+  <section class="score-panel">
+    <div class="score-box win">
+      <p>WINS</p>
+      <h2 id="wins">0</h2>
+    </div>
+    <div class="score-box loss">
+      <p>LOSSES</p>
+      <h2 id="losses">0</h2>
+    </div>
+    <div class="score-box draw">
+      <p>DRAWS</p>
+      <h2 id="draws">0</h2>
+    </div>
+  </section>
+
+  <section class="battle-status">
+    <h3 id="result">SELECT YOUR MOVE</h3>
+    <p id="moves"></p>
+  </section>
+
+  <section class="controls">
+    <button data-choice="rock">🪨</button>
+    <button data-choice="paper">📄</button>
+    <button data-choice="scissors">✂️</button>
+  </section>
+
+  <button class="reset">RESET MATCH</button>
+
+</div>
+
+<!-- Sounds -->
+<audio id="click" src="./sounds/click.mp3"></audio>
+<audio id="win" src="./sounds/win.mp3"></audio>
+<audio id="lose" src="./sounds/lose.mp3"></audio>
+<audio id="draw" src="./sounds/draw.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
